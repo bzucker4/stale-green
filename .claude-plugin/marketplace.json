@@ -1,0 +1,8 @@
+{
+  "name": "stale-green",
+  "owner": { "name": "bzucker4" },
+  "metadata": { "description": "A Stop hook that catches untested edits" },
+  "plugins": [
+    { "name": "stale-green", "source": "./", "description": "Stops Claude from calling work done when files changed after the last passing test run" }
+  ]
+}

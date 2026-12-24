@@ -1,0 +1,10 @@
+{
+  "name": "stale-green",
+  "version": "0.1.0",
+  "description": "Stops Claude from calling work done when files changed after the last passing test run",
+  "author": { "name": "bzucker4", "url": "https://github.com/bzucker4" },
+  "homepage": "https://github.com/bzucker4/stale-green",
+  "repository": "https://github.com/bzucker4/stale-green",
+  "license": "MIT",
+  "keywords": ["testing", "hooks", "verification"]
+}
